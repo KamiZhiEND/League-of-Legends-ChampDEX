@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>League of Legends ChampDEX</title>
+    <link rel="stylesheet" href="styles/styleMain.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <script src="scripts/main.js" defer></script>
+</head>
+<body>
+<!-- Header menú superior -->
+<header class="menu-superior">
+    <h2 class="titulo-menu">Campeones</h2>
+    <img src="img/iconos/sol.jpg" alt="Tema" id="iconoTema" class="icono-tema">
+    <!-- nav para navegación -->
+    <nav class="botones-menu">
+        <button id="btnAnyadir" class="boton-menu" onclick="abrirPopupAnyadir()">Añadir Campeón</button>
+        <input type="text" id="barraBusqueda" class="boton-menu" placeholder="Busca un campeón...">
+        <button id="btnBuscar" class="boton-menu" onclick="buscarTarjetas()">Buscar</button>
+        <select id="selectorTema" class="boton-menu">
+            <option value="claro">Claro</option>
+            <option value="oscuro">Oscuro</option>
+            <option value="personalizado">Personalizado</option>
+        </select>
+    </nav>
+</header>
+
+<!-- Main de tarjetas -->
+<main id="contenedor-principal">
+    <!-- Tarjetas desde JS -->
+</main>
+
+<!-- Footer -->
+<footer>
+    ©1DAW
+    <p>Proyecto realizado por David Wei Xu</p>
+</footer>
+
+<!-- Popup tema personalizado -->
+<div id="popupTema" class="popup">
+    <h3>Personaliza tu tema</h3>
+    <div class="popup-contenido">
+        <label>Color del Header:</label>
+        <input type="color" id="colorHeader" value="#c9a87c">
+        <label>Color del Main:</label>
+        <input type="color" id="colorMain" value="#f5f0e8">
+        <label>Color del Footer:</label>
+        <input type="color" id="colorFooter" value="#a87b5a">
+        <label>Color del Texto:</label>
+        <input type="color" id="colorTexto" value="#E0E0E0">
+        <div class="popup-botones">
+            <button onclick="aplicarTemaPersonalizado()">Aplicar</button>
+            <button onclick="cerrarPopupTema()">Cerrar</button>
+        </div>
+    </div>
+</div>
+
+<!-- Popup añadir campeón -->
+<div id="popupAnyadir" class="popup">
+    <h3>Añadir nuevo campeón</h3>
+    <div class="popup-contenido">
+        <input type="file" id="inputImagen" accept="image/*">
+        <input type="text" id="inputTitulo" placeholder="Nombre del campeón">
+        <input type="text" id="inputDescripcion" placeholder="Frase que defina a los que jueguen este campeon">
+        <input type="text" id="inputOtp" placeholder="OTP, si no lo sabes buscalo en google">
+        <div class="popup-botones">
+            <button onclick="anyadirTarjetaDesdePopup()">Añadir</button>
+            <button onclick="cerrarPopupAnyadir()">Cancelar</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>

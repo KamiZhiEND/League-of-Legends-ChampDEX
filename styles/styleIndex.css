@@ -1,0 +1,108 @@
+
+:root {
+    --fondo-index: #151515;
+    --color-titulo: #ec0606;
+    --color-boton: #380f7a;
+    --color-boton-hover: #640967;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--fondo-index);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* Header título principal */
+#titulo-superior {
+    padding-top: 70px;
+    width: 100%;
+}
+
+#titulo-superior h1 {
+    font-size: 6rem;
+    font-weight: 700;
+    color: var(--color-titulo);
+    text-shadow: 0 4px 8px rgba(243, 237, 237, 0.3);
+    animation: temblor 0.5s ease-in-out 2;
+    display: inline-block;
+}
+
+/* Animación temblor */
+@keyframes temblor {
+    0% { transform: translate(0, 0) rotate(0deg); }
+    10% { transform: translate(-2px, -1px) rotate(-0.5deg); }
+    20% { transform: translate(2px, 1px) rotate(0.5deg); }
+    30% { transform: translate(-3px, 0px) rotate(0deg); }
+    40% { transform: translate(3px, 1px) rotate(0.5deg); }
+    50% { transform: translate(-1px, -1px) rotate(-0.5deg); }
+    60% { transform: translate(2px, 0px) rotate(0deg); }
+    70% { transform: translate(-2px, 1px) rotate(0.5deg); }
+    80% { transform: translate(1px, -1px) rotate(-0.5deg); }
+    90% { transform: translate(-1px, 0px) rotate(0deg); }
+    100% { transform: translate(0, 0) rotate(0deg); }
+}
+
+#titulo-superior h1:hover {
+    animation: temblor 0.3s ease-in-out infinite;
+}
+
+/* Main contenedor central */
+.contenedor-principal {
+    max-width: 800px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    animation: aparecer 1.5s ease forwards;
+    padding-bottom: 50px;
+}
+
+/* Animación entrada */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.subtitulo {
+    font-size: 2.4rem;
+    font-weight: 400;
+    color: var(--color-boton-hover);
+    text-shadow: 0 2px 4px rgba(243, 237, 237, 0.3);
+}
+
+/* Botón entrada */
+#boton-entrada {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    padding: 15px 40px;
+    background-color: var(--color-boton);
+    color: #d3c8c8;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(236, 230, 230, 0.3);
+    transition: all 0.2s ease;
+    margin: 0 auto;
+    width: fit-content;
+}
+
+#boton-entrada:hover {
+    background-color: var(--color-boton-hover);
+    box-shadow: 0 6px 50px rgba(232, 227, 227, 0.5);
+    transform: translateY(-5px);
+}

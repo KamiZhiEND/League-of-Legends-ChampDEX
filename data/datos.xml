@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Campeones LoL -->
+<campeones xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:noNamespaceSchemaLocation="datos.xsd">
+
+    <!-- Ahri -->
+    <campeon id="1">
+        <nombre>Ahri</nombre>
+        <descripcion>500 pavos, yo no digo nada mas
+        </descripcion>
+        <otp>Peng04 </otp>
+        <imagen>img/ahri.jpg</imagen>
+    </campeon>
+
+    <!-- Teeeeemo el tejon -->
+    <campeon id="2">
+        <nombre>Teemo</nombre>
+        <descripcion>Niño ratas, les faltan atencion en casa
+        </descripcion>
+        <otp> Dama</otp>
+        <imagen>img/teemo.jpg</imagen>
+    </campeon>
+
+    <!-- Demaciaaa -->
+    <campeon id="3">
+        <nombre>Garen</nombre>
+        <descripcion>DEMACIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        </descripcion>
+        <otp>CHINESE PALCO</otp>
+        <imagen>img/garen.jpg</imagen>
+    </campeon>
+
+    <!-- Evelynn -->
+    <campeon id="4">
+        <nombre>Evelynn</nombre>
+        <descripcion>Novio? Prefiero llegar a silveeer
+        </descripcion>
+        <otp>neymar edit</otp>
+        <imagen>img/evelynn.jpg</imagen>
+    </campeon>
+
+    <!-- Kaisa -->
+    <campeon id="5">
+        <nombre>Kai'Sa</nombre>
+        <descripcion>"Miren mi daño, por favor, solo me toca mancos".
+        </descripcion>
+        <otp>Kakarot</otp>
+        <imagen>img/kaisa.jpg</imagen>
+    </campeon>
+
+    <!-- Akali -->
+    <campeon id="6">
+        <nombre>Akali</nombre>
+        <descripcion>"FREEEE game eazy peazy".
+        </descripcion>
+        <otp>PLAYBOY QUARTIER</otp>
+        <imagen>img/akali.jpg</imagen>
+    </campeon>
+
+    <!-- 1/9 Inter -->
+    <campeon id="7">
+        <nombre>Yasuo</nombre>
+        <descripcion>"0/10 por favor reporten a este Yasuo. GG go next"
+        </descripcion>
+        <otp>Rogasan</otp>
+        <imagen>img/yasuo.jpg</imagen>
+    </campeon>
+
+    <!-- NOXUUUS -->
+    <campeon id="8">
+        <nombre>Darius</nombre>
+        <descripcion>¡CHAAAAAAAAAAAAAT! ¿Vieron eso? ¡Soy un puto animal!
+        </descripcion>
+        <otp>RaiderGO</otp>
+        <imagen>img/darius.jpg</imagen>
+    </campeon>
+
+</campeones>

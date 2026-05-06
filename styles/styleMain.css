@@ -1,0 +1,268 @@
+/*  Variables CSS (Modo oscuro por defecto) */
+:root {
+    --color-header: #1A1A1A;
+    --color-main: #2D2D2D;
+    --color-footer: #000000;
+    --color-texto: #E0E0E0;
+    --color-tarjeta: #3D3D3D;
+    --color-sombra: rgba(0, 0, 0, 0.3);
+    --color-boton: #B8860B;
+    --color-boton-texto: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--color-main);
+    color: var(--color-texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* HEADER */
+.menu-superior {
+    background-color: var(--color-header);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px var(--color-sombra);
+}
+
+.titulo-menu {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--color-texto);
+    margin-bottom: 15px;
+}
+
+/* Navegación (botones, input, select) */
+.botones-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.boton-menu {
+    font-family: 'Poppins', sans-serif;
+    padding: 10px 20px;
+    border: none;
+    background-color: var(--color-boton);
+    color: var(--color-boton-texto);
+    font-weight: 500;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: opacity 0.2s;
+}
+
+.boton-menu:hover {
+    opacity: 0.9;
+}
+
+#barraBusqueda {
+    background-color: #4A4A4A;
+    color: var(--color-texto);
+    min-width: 250px;
+    cursor: text;
+}
+
+#barraBusqueda::placeholder {
+    color: #AAAAAA;
+}
+
+/*MAIN (GRID)*/
+#contenedor-principal {
+    background-color: var(--color-main);
+    padding: 30px;
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 25px;
+    justify-content: center;
+    align-items: start;
+}
+
+/* =TARJETAS (FLEX)*/
+.tarjeta {
+    background-color: var(--color-tarjeta);
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--color-sombra);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.tarjeta:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid var(--color-boton);
+}
+
+.tarjeta h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    padding: 15px 15px 5px 15px;
+    color: var(--color-texto);
+}
+
+.tarjeta p {
+    font-size: 1rem;
+    padding: 0 15px 20px 15px;
+    color: var(--color-texto);
+    opacity: 0.9;
+    flex: 1;
+}
+
+/* FOOTER     */
+footer {
+    background-color: var(--color-footer);
+    color: var(--color-texto);
+    text-align: center;
+    padding: 15px;
+    font-weight: 400;
+    font-size: 0.95rem;
+    border-top: 2px solid var(--color-boton);
+}
+
+/* POPUPS (MODALES)  */
+.popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #3D3D3D;
+    padding: 30px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    min-width: 300px;
+    border: 2px solid var(--color-boton);
+}
+
+.popup h3 {
+    color: var(--color-texto);
+    margin-bottom: 20px;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.popup-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.popup-contenido input,
+.popup-contenido label {
+    font-family: 'Poppins', sans-serif;
+    width: 100%;
+}
+
+.popup-contenido input[type="text"],
+.popup-contenido input[type="file"] {
+    padding: 10px;
+    border: 1px solid var(--color-boton);
+    background-color: #4A4A4A;
+    color: var(--color-texto);
+}
+
+.popup-contenido input[type="color"] {
+    height: 40px;
+    padding: 5px;
+    border: 1px solid var(--color-boton);
+    cursor: pointer;
+    background-color: #4A4A4A;
+}
+
+.popup-botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.popup-botones button {
+    font-family: 'Poppins', sans-serif;
+    padding: 10px 25px;
+    border: none;
+    background-color: var(--color-boton);
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.popup-botones button:hover {
+    opacity: 0.8;
+    background-color: #F1C40F;
+}
+
+/* EXTRAS */
+.icono-tema {
+    width: 30px;
+    height: 30px;
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.icono-tema:hover {
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Estilo especial para el texto OTP */
+.otp-texto {
+    background: linear-gradient(135deg, var(--color-boton) 0%, #F1C40F 100%);
+    color: #1A1A1A;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 8px 15px;
+    margin: 0 15px 15px 15px;
+    border-radius: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 215, 0, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.otp-texto::before {
+    content: "★";
+    position: absolute;
+    left: 10px;
+    opacity: 0.5;
+    animation: brillo 2s infinite;
+}
+
+.otp-texto::after {
+    content: "★";
+    position: absolute;
+    right: 10px;
+    opacity: 0.5;
+    animation: brillo 2s infinite 1s;
+}
+
+.otp-texto strong {
+    font-weight: 700;
+    margin-right: 5px;
+    color: #000;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
